@@ -1,0 +1,6 @@
+{
+  "name": "Lời Chúc May Mắn Lê Thị Quỳnh",
+  "description": "Website gửi lời chúc may mắn và đếm ngược kỳ thi tốt nghiệp THPT 2026 dành riêng cho Lê Thị Quỳnh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
